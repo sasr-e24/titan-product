@@ -1,10 +1,14 @@
-# KingCobra — platform microsite
+# FletchAero — product site
 
-Single-page site for the KingCobra heavy-lift UAV platform.
+Homepage plus product pages for KC TITAN and KC SPOT.
 Static HTML, no build step. Open `index.html` or serve the folder.
 
-    index.html      whole site — markup, styles and scripts inline
-    media/          hero video, poster, payload configuration renders
+    index.html      homepage: all four products
+    titan.html      KC TITAN, with configurator and specs
+    spot.html       KC SPOT
+    endurance-isr.html  redirect to spot.html (old address)
+    draft/          redirect to the homepage
+    media/          hero video, poster, product images, payload configuration renders
 
 **Configurator** — five payload configurations that auto-advance every 4.8s,
 pause on hover, stop on click and resume after 14s idle. Only runs while the
